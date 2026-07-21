@@ -1,0 +1,9 @@
+# requirements.txt
+# Dependencies for Astrophysics Data Analysis & Stellar Modeling in Python
+# Covers: Assignment 1, Assignment 2, and Assignment 3
+# Author: RAHERINIAINA Niriantsoa Francia
+# Python Environment: 3.13
+
+numpy>=2.1.0
+pandas>=2.2.0
+matplotlib>=3.9.0

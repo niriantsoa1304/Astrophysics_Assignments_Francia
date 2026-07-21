@@ -1,0 +1,12 @@
+Name,Type,Distance_Mly,Luminosity_Lsun
+Galaxy A,elliptical,100,1e10  
+Galaxy B,spiral,150,2e10  
+Galaxy C,irregular,200,5e9  
+Galaxy D,elliptical,120,8e9  
+Galaxy E,spiral,180,3e10  
+Galaxy F,spiral,250,4e10  
+Galaxy G,spiral,300,5e10  
+Galaxy H,spiral,400,6e10  
+Galaxy I,spiral,200,7e10  
+Galaxy J,spiral,350,8e10  
+Galaxy K,spiral,300,9e10
